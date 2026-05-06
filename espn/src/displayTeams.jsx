@@ -7,7 +7,7 @@ function Team({ competitor }) {
     <div className="team">
       <img src={team.logo} alt={team.displayName} />
       <p>{team.displayName}</p>
-
+      <p>{competitor.score}</p>
       {competitor.winner && <span className="winner">Winner</span>}
     </div>
   );
